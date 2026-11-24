@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552081158737",
+    "project_id": "chore-rotation-7cb2f",
+    "storage_bucket": "chore-rotation-7cb2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552081158737:android:1fea9c6241d68b9e8ebe70",
+        "android_client_info": {
+          "package_name": "com.example.chore_rotation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAn5ifBdjvEr3627SdwFebW0cyLMvvlEDE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
